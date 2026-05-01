@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARENA — Multiplayer Games</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HOME -->
+<div id="home" class="view active">
+  <div class="home-bg"></div>
+  <header class="home-header">
+    <div class="logo">ARENA<span>.</span></div>
+    <div class="nav-badge">8 Games &nbsp;&middot;&nbsp; Multiplayer</div>
+  </header>
+  <section class="home-hero">
+    <h1>PLAY<br><em>TOGETHER</em></h1>
+    <p>Eight competitive multiplayer games. One link, no installs. Invite anyone on any device and compete in real time.</p>
+  </section>
+  <section class="games-grid" id="games-grid"></section>
+</div>
+
+<!-- GAME WRAPPER -->
+<div id="game-wrapper" class="view">
+  <nav class="game-nav">
+    <button class="back-btn">&#8592; BACK</button>
+    <span class="game-title-bar" id="nav-game-title"></span>
+    <div class="timer-badge" id="global-timer" style="display:none"></div>
+  </nav>
+  <div id="game-content"></div>
+</div>
+
+<!-- COUNTDOWN OVERLAY -->
+<div class="countdown-overlay" id="countdown-overlay">
+  <div class="countdown-num" id="countdown-num"></div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- Single entry point — ES module, loads everything else -->
+<script type="module" src="app.js"></script>
+</body>
+</html>
